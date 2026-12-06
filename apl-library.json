@@ -1,0 +1,20 @@
+{
+  "name": "tzwhere",
+  "package": "tzwhere",
+  "version": "1.0.0",
+  "title": "مكتبة tzwhere — مكتبة tzwhere للغة APL للغة APL",
+  "description": "مكتبة tzwhere للغة APL. كلمات عربية للغة APL تلف حزمة tzwhere.",
+  "entry": "tzwhere_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "tzwhere"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "tzwhere"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-tzwhere"
+}
